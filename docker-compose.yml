@@ -1,6 +1,6 @@
 services:
   portainer-agents:
-    image: portainer/agent:2.45.5
+    image: portainer/agent:2.45.6
     environment:
     - AGENT_CLUSTER_ADDR=tasks.portainer-agents
     volumes:
